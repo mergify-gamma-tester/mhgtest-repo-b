@@ -1,0 +1,8 @@
+---
+pull_request_rules:
+  - name: default
+    conditions:
+      - base-branch=main
+    actions:
+      queue:
+        name: default
