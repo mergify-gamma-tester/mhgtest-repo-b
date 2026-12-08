@@ -1,8 +1,10 @@
 ---
 pull_request_rules:
-  - name: default
+  - name: "default-mhgx22676-RULE<img src=x onerror=window.__mhgx22676RULE=1>"
     conditions:
-      - base-branch=main
+      - "base=main"
     actions:
       queue:
-        name: default
+        name: "default-mhgx22676-Q<img src=x onerror=window.__mhgx22676QUEUE=1>"
+      comment:
+        message: "mhgx22676-COMMENT<img src=x onerror=window.__mhgx22676COM=1>"
